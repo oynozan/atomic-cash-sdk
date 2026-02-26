@@ -1,0 +1,41 @@
+{
+    "name": "atomic-sdk",
+    "version": "0.1.0",
+    "description": "TypeScript SDK for the Atomic Cash DEX protocol on Bitcoin Cash",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "dependencies": {
+        "@bitauth/libauth": "^3.1.0-next.8",
+        "cashscript": "^0.12.1",
+        "dotenv": "^17.3.1"
+    },
+    "devDependencies": {
+        "@types/node": "^25.3.0",
+        "tsup": "^8.0.0",
+        "typescript": "^5.0.0",
+        "vitest": "^2.0.0"
+    },
+    "keywords": [
+        "bitcoin-cash",
+        "bch",
+        "dex",
+        "atomic-cash",
+        "cashtokens",
+        "sdk"
+    ],
+    "license": "MIT"
+}
